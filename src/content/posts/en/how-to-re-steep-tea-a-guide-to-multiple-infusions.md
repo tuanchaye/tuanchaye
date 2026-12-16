@@ -84,7 +84,7 @@ Gongfu brewing handles the same problem differently, by starting very short and 
 
 Two adjustments are worth knowing. If a late infusion tastes thin rather than merely light, raising the water temperature by a few degrees often does more than extending the time. And if it tastes harsh rather than weak, the problem is usually the opposite — you left the leaf sitting too long and pulled the late-arriving catechins forward. Our [water temperature guide](<>) has the ranges by tea type.
 
-![](https://s.coze.cn/image/e7iA0uYscoI/)
+![](/images/mirrored/feccb8c6c284a99d.jpg)
 
 ## Storing Wet Leaves Between Sessions
 

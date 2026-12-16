@@ -80,7 +80,7 @@ Die Gongfu-Zubereitung löst dasselbe Problem anders, indem sie sehr kurz beginn
 
 Zwei Anpassungen sind wissenswert. Wenn ein später Aufguss dünn statt bloß leicht schmeckt, bewirkt eine Erhöhung der Wassertemperatur um einige Grad oft mehr als eine Verlängerung der Zeit. Und wenn er herb statt schwach schmeckt, liegt das Problem meist umgekehrt – Sie haben das Blatt zu lange stehen lassen und die spät ankommenden Catechine nach vorn gezogen. Unser [Leitfaden zur Wassertemperatur](<>) enthält die Bereiche nach Teetyp.
 
-![](https://s.coze.cn/image/e7iA0uYscoI/)
+![](/images/mirrored/feccb8c6c284a99d.jpg)
 
 ## Feuchte Blätter zwischen den Sitzungen aufbewahren
 

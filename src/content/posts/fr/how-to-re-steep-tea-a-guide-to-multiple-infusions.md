@@ -80,7 +80,7 @@ L'infusion gongfu traite le même problème différemment, en commençant très 
 
 Deux ajustements méritent d'être connus. Si une infusion tardive a un goût mince plutôt que simplement léger, élever la température de l'eau de quelques degrés fait souvent plus que prolonger le temps. Et si elle a un goût âpre plutôt que faible, le problème est généralement l'inverse — vous avez laissé la feuille trop longtemps et tiré les catéchines tardives vers l'avant. Notre [guide des températures de l'eau](<>) donne les plages par type de thé.
 
-![](https://s.coze.cn/image/e7iA0uYscoI/)
+![](/images/mirrored/feccb8c6c284a99d.jpg)
 
 ## Conserver les feuilles humides entre les séances
 

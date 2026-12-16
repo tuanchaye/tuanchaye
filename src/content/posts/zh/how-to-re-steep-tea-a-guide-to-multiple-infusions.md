@@ -80,7 +80,7 @@ cover: "/images/uploads/cover-glass-gaiwan-second-infusion.jpg"
 
 有两个调整值得了解。如果后段某一泡尝起来是寡淡而非仅仅是清淡，把水温提高几度往往比延长时间更有效。而如果它尝起来是粗涩而非淡薄，问题通常恰恰相反——你让茶叶浸泡得太久，把较晚析出的儿茶素提前拉了出来。我们的[水温指南](<>)列出了各类茶的温度范围。
 
-![](https://s.coze.cn/image/e7iA0uYscoI/)
+![](/images/mirrored/feccb8c6c284a99d.jpg)
 
 ## 两次冲泡之间如何存放湿叶
 

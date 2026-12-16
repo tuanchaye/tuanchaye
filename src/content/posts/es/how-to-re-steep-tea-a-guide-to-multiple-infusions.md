@@ -80,7 +80,7 @@ La preparación gongfu aborda el mismo problema de otra manera: empieza muy cort
 
 Vale la pena conocer dos ajustes. Si una infusión tardía sabe fina en lugar de simplemente ligera, subir la temperatura del agua unos grados suele hacer más que extender el tiempo. Y si sabe áspera en lugar de débil, el problema suele ser el contrario —dejaste la hoja demasiado tiempo y arrastraste hacia adelante las catequinas que llegan tarde. Nuestra [guía de temperatura del agua](<>) tiene los rangos por tipo de té.
 
-![](https://s.coze.cn/image/e7iA0uYscoI/)
+![](/images/mirrored/feccb8c6c284a99d.jpg)
 
 ## Guardar las hojas húmedas entre sesiones
 

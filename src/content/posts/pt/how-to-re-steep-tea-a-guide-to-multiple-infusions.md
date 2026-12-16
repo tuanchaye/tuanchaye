@@ -80,7 +80,7 @@ O preparo gongfu lida com o mesmo problema de forma diferente, começando muito 
 
 Dois ajustes merecem ser conhecidos. Se uma infusão tardia tem sabor fino em vez de apenas leve, aumentar a temperatura da água em alguns graus costuma fazer mais do que estender o tempo. E se tem sabor áspero em vez de fraco, o problema geralmente é o oposto — você deixou a folha descansando por tempo demais e puxou as catequinas que chegam tarde para mais cedo. Nosso [guia de temperatura da água](<>) tem as faixas por tipo de chá.
 
-![](https://s.coze.cn/image/e7iA0uYscoI/)
+![](/images/mirrored/feccb8c6c284a99d.jpg)
 
 ## Armazenando Folhas Úmidas Entre Sessões
 
