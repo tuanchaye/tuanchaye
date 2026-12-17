@@ -48,7 +48,7 @@ Tabela
 
 Esperar uma hora reduziu o efeito inibitório aproximadamente pela metade e restaurou a absorção ao nível do controle.
 
-![](https://s.coze.cn/image/WYJxOd8iRMc/)
+![](/images/mirrored/528b6038f7d1258d.jpg)
 
 A inibição absoluta aqui, 37 por cento, é menor que os 60 a 70 por cento da literatura de revisão porque o mingau de cereais contém fitato, ele próprio um inibidor. Refeições diferentes produzem números diferentes; o efeito *relativo* do intervalo é o que se transfere.
 

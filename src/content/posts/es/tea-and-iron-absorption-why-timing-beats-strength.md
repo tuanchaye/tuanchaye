@@ -48,7 +48,7 @@ Tabla
 
 Esperar una hora redujo el efecto inhibitorio aproximadamente a la mitad y devolvió la absorción al nivel del control.
 
-![](https://s.coze.cn/image/WYJxOd8iRMc/)
+![](/images/mirrored/528b6038f7d1258d.jpg)
 
 La inhibición absoluta aquí, del 37 por ciento, es menor que el 60 a 70 por ciento de la literatura de revisión porque la papilla de cereales contiene fitato, que es en sí mismo un inhibidor. Comidas distintas producen cifras distintas; lo que se traslada es el efecto *relativo* de la separación.
 

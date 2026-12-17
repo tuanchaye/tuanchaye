@@ -48,7 +48,7 @@ Tabelle
 
 Eine Stunde Warten halbierte den hemmenden Effekt ungefähr und stellte die Aufnahme auf das Kontrollniveau wieder her.
 
-![](https://s.coze.cn/image/WYJxOd8iRMc/)
+![](/images/mirrored/528b6038f7d1258d.jpg)
 
 Die absolute Hemmung liegt hier mit 37 Prozent niedriger als die 60 bis 70 Prozent der Übersichtsliteratur, weil Getreidebrei Phytat enthält, das selbst ein Hemmstoff ist. Unterschiedliche Mahlzeiten ergeben unterschiedliche Zahlen; übertragbar ist der *relative* Effekt des Abstands.
 

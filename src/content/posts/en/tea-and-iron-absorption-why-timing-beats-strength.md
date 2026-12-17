@@ -52,7 +52,7 @@ A 2017 controlled trial in the *American Journal of Clinical Nutrition* gave t
 
 Waiting an hour cut the inhibitory effect roughly in half and restored absorption to the control level.
 
-![](https://s.coze.cn/image/WYJxOd8iRMc/)
+![](/images/mirrored/528b6038f7d1258d.jpg)
 
 The absolute inhibition here, 37 percent, is lower than the review literature's 60 to 70 percent because cereal porridge carries phytate, itself an inhibitor. Different meals produce different numbers; the *relative* effect of the gap is what transfers.
 

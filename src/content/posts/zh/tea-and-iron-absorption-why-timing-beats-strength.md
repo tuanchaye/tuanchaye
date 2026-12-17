@@ -48,7 +48,7 @@ Richard Hurrell及其同事2000年发表于*Critical Reviews in Food Science and
 
 等待一小时使抑制作用大约减半，并使吸收恢复到对照水平。
 
-![](https://s.coze.cn/image/WYJxOd8iRMc/)
+![](/images/mirrored/528b6038f7d1258d.jpg)
 
 这里的绝对抑制率37%低于综述文献中的60%至70%，因为谷物燕麦粥含有植酸，而植酸本身就是一种抑制剂。不同的餐食会产生不同的数字；能够推广的是间隔带来的*相对*效果。
 

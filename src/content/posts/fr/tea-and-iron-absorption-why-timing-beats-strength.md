@@ -48,7 +48,7 @@ Tableau
 
 Attendre une heure a divisé l'effet inhibiteur à peu près par deux et rétabli l'absorption au niveau du témoin.
 
-![](https://s.coze.cn/image/WYJxOd8iRMc/)
+![](/images/mirrored/528b6038f7d1258d.jpg)
 
 L'inhibition absolue ici, 37 pour cent, est inférieure aux 60 à 70 pour cent de la littérature de revue parce que le porridge de céréales contient du phytate, lui-même inhibiteur. Des repas différents produisent des chiffres différents ; c'est l'effet *relatif* de l'intervalle qui se transpose.
 

@@ -48,7 +48,7 @@ cover: "/images/uploads/5c774ab9013c4c44936163ecf0ba5c0a~tplv-jv50ctfexx-compres
 
 1時間待つと阻害効果はおよそ半分になり、吸収は対照レベルに戻りました。
 
-![](https://s.coze.cn/image/WYJxOd8iRMc/)
+![](/images/mirrored/528b6038f7d1258d.jpg)
 
 ここでの絶対的な阻害率37%は、レビュー文献の60〜70%より低い値です。穀物のお粥にはフィチン酸が含まれ、それ自体が阻害剤だからです。食事が違えば数字も変わりますが、間隔を空けることの*相対的*な効果は応用できます。
 
