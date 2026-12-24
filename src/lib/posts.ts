@@ -29,7 +29,9 @@ export async function getPostsForLocale(locale: Locale): Promise<PostView[]> {
   const enPosts = all.filter((p) => p.slug.startsWith('en/'));
   return enPosts.map((en) => {
     const base = baseSlug(en.slug);
-    const tr = all.find((p) => p.slug === `${locale}/${base}`);
+    // Astro 会把 content slug 归一化成小写（zh-Hant → zh-hant），比较时需统一小写，
+    // 否则带大写字母的语言码永远匹配不到译文，全部回退英文。
+    const tr = all.find((p) => p.slug.toLowerCase() === `${locale}/${base}`.toLowerCase());
     const src = tr || en;
     return {
       base,
@@ -55,7 +57,7 @@ export function sortPostViews(posts: PostView[]): PostView[] {
 // 单篇文章在某语言下的视图（含 fallback 标记）
 export async function getPostView(locale: Locale, base: string) {
   const all = await getCollection('posts');
-  const tr = all.find((p) => p.slug === `${locale}/${base}`);
+  const tr = all.find((p) => p.slug.toLowerCase() === `${locale}/${base}`.toLowerCase());
   const en = all.find((p) => p.slug === `en/${base}`);
   const src = tr || en;
   if (!src) return null;

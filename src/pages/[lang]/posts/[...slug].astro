@@ -14,7 +14,7 @@ export async function getStaticPaths() {
   for (const lang of LOCALES) {
     for (const en of enPosts) {
       const base = en.slug.split('/').slice(1).join('/');
-      const tr = all.find((p) => p.slug === `${lang}/${base}`);
+      const tr = all.find((p) => p.slug.toLowerCase() === `${lang}/${base}`.toLowerCase());
       const post = tr || en;
       paths.push({
         params: { lang, slug: base },
