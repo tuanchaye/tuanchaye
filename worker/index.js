@@ -189,7 +189,7 @@ export default {
         if (p.length > 1 && p.endsWith('/') && !p.startsWith('/api/') && !p.startsWith('/admin/')) {
           return Response.redirect(new URL(p.replace(/\/+$/, '') || '/', url.origin).toString(), 301);
         }
-        const SUPPORTED = ['en', 'zh', 'es', 'fr', 'de', 'ja', 'pt', 'ru'];
+        const SUPPORTED = ['en', 'zh', 'zh-Hant', 'es', 'fr', 'de', 'ja', 'pt', 'ru'];
         const hasPrefix = SUPPORTED.some((l) => p === '/' + l || p.startsWith('/' + l + '/'));
         const skip =
           p.startsWith('/api/') ||
@@ -204,12 +204,13 @@ export default {
         if (!hasPrefix && !skip) {
           let lang = 'en';
           const cookie = request.headers.get('cookie') || '';
-          const m = cookie.match(/(?:^|;\s*)tealang=([a-z]{2})/);
+          const m = cookie.match(/(?:^|;\s*)tealang=([a-z]{2}(?:-[A-Za-z]{4})?)/);
           if (m && SUPPORTED.includes(m[1])) {
             lang = m[1];
           } else {
             const COUNTRY_MAP = {
-              CN: 'zh', HK: 'zh', TW: 'zh', SG: 'zh', MY: 'zh', MO: 'zh',
+              CN: 'zh', SG: 'zh', MY: 'zh',
+              HK: 'zh-Hant', TW: 'zh-Hant', MO: 'zh-Hant',
               ES: 'es', MX: 'es', AR: 'es', CO: 'es', CL: 'es', PE: 'es', VE: 'es',
               EC: 'es', UY: 'es', PY: 'es', BO: 'es', CR: 'es', DO: 'es', PA: 'es',
               GT: 'es', SV: 'es', HN: 'es', NI: 'es', CU: 'es', PR: 'es', GQ: 'es',

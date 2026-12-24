@@ -120,7 +120,7 @@ const jsonLd = {
             var path = window.location.pathname;
             var parts = path.split('/');
             // 去掉已有的语言前缀
-            if (parts[1] && ['en','zh','es','fr','de','ja','pt','ru'].indexOf(parts[1]) !== -1) {
+            if (parts[1] && ['en','zh','zh-Hant','es','fr','de','ja','pt','ru'].indexOf(parts[1]) !== -1) {
               parts.splice(1, 1);
             }
             var can = parts.join('/');

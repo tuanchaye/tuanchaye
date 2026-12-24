@@ -1,7 +1,7 @@
 // 多语言站点配置
 // 所有公开页面均带 /{lang}/ 前缀（含默认语言 en），由 Cloudflare Worker 按访客国家/手动选择跳转。
 
-export const LOCALES = ['en', 'zh', 'es', 'fr', 'de', 'ja', 'pt', 'ru'] as const;
+export const LOCALES = ['en', 'zh', 'zh-Hant', 'es', 'fr', 'de', 'ja', 'pt', 'ru'] as const;
 export type Locale = (typeof LOCALES)[number];
 
 export const DEFAULT_LOCALE: Locale = 'en';
@@ -10,6 +10,7 @@ export const DEFAULT_LOCALE: Locale = 'en';
 export const LOCALE_NAMES: Record<Locale, string> = {
   en: 'English',
   zh: '中文',
+  'zh-Hant': '繁體中文',
   es: 'Español',
   fr: 'Français',
   de: 'Deutsch',
@@ -21,8 +22,9 @@ export const LOCALE_NAMES: Record<Locale, string> = {
 // Cloudflare 请求头 request.cf.country（ISO-3166-1 alpha-2）-> 站点语言
 // 未列出或无法识别的国家一律回退到英文。
 export const COUNTRY_TO_LOCALE: Record<string, Locale> = {
-  // 中文圈
-  CN: 'zh', HK: 'zh', TW: 'zh', MO: 'zh', SG: 'zh', MY: 'zh',
+  // 中文圈：简体使用地区走 zh，繁体使用地区走 zh-Hant
+  CN: 'zh', SG: 'zh', MY: 'zh',
+  HK: 'zh-Hant', TW: 'zh-Hant', MO: 'zh-Hant',
   // 西班牙语圈
   ES: 'es', MX: 'es', AR: 'es', CO: 'es', CL: 'es', PE: 'es', VE: 'es',
   EC: 'es', UY: 'es', PY: 'es', BO: 'es', CR: 'es', DO: 'es', PA: 'es',

@@ -10,6 +10,10 @@ export const ABOUT: Record<Locale, string[]> = {
     '团茶叶（TuanChaYe）是一个面向全球读者的中国茶知识平台，帮助你了解中国茶——它的种类、冲泡方法、茶文化，以及如何挑选与购买好茶。',
     '我们的内容经过钻研与撰写，力求通俗易懂、准确且实用。本站为独立站点，依靠广告运营，不直接售卖茶叶。',
   ],
+  'zh-Hant': [
+    '團茶葉（TuanChaYe）是面向全球讀者的中國茶知識平台，幫助你認識中國茶——它的種類、沖泡方法、茶文化，以及如何挑選與購買好茶。',
+    '我們的內容經過鑽研與撰寫，力求通俗易懂、準確且實用。本站為獨立站點，依靠廣告營運，不直接販售茶葉。',
+  ],
   es: [
     'TuanChaYe (团茶叶) es una plataforma de conocimiento sobre el té chino para lectores de todo el mundo que quieren entender el té chino: sus tipos, métodos de preparación, cultura y cómo elegir y comprar buen té.',
     'Nuestro contenido está investigado y redactado para ser accesible, preciso y práctico. Somos un sitio independiente financiado por publicidad; no vendemos té directamente.',
@@ -50,6 +54,13 @@ export const CONTACT: Record<Locale, { body: string[]; note: string }> = {
       '我们会在几个工作日内回复。',
     ],
     note: '请注意：我们仅分享一般性的茶知识，不提供医疗或健康建议。',
+  },
+  'zh-Hant': {
+    body: [
+      '有疑問、建議或糾錯？歡迎來信：zhishuyunqi001@hwpys.com。',
+      '我們會在幾個工作日內回覆。',
+    ],
+    note: '請注意：我們僅分享一般性的茶知識，不提供醫療或健康建議。',
   },
   es: {
     body: [
@@ -110,6 +121,14 @@ export const PRIVACY: Record<Locale, { updated: string; sections: { h: string; p
       { h: '1. 我们收集的信息', p: '团茶叶是一个内容型网站。阅读文章无需注册账户。我们可能通过分析与广告合作伙伴（如 Google AdSense）收集匿名使用数据，包括浏览页面、大致位置、设备与浏览器类型。' },
       { h: '2. Cookie 与广告', p: '我们使用 Google AdSense 投放广告。AdSense 及其合作伙伴可能使用 Cookie 来个性化广告并衡量效果。你可通过 Google 广告设置管理偏好并选择退出个性化广告。' },
       { h: '3. 联系我们', p: '隐私相关请求请联系：zhishuyunqi001@hwpys.com。' },
+    ],
+  },
+  'zh-Hant': {
+    updated: '最後更新：2026-10-17',
+    sections: [
+      { h: '1. 我們收集的資訊', p: '團茶葉是內容型網站，閱讀文章無須註冊帳號。我們可能透過分析與廣告合作夥伴（如 Google AdSense）收集匿名使用資料，包括瀏覽頁面、大致位置、裝置與瀏覽器類型。' },
+      { h: '2. Cookie 與廣告', p: '我們使用 Google AdSense 投放廣告。AdSense 及其合作夥伴可能使用 Cookie 個人化廣告並衡量成效。你可透過 Google 廣告設定管理偏好，並選擇退出個人化廣告。' },
+      { h: '3. 聯絡我們', p: '隱私相關請求請聯絡：zhishuyunqi001@hwpys.com。' },
     ],
   },
   es: {

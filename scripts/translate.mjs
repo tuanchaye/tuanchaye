@@ -23,6 +23,7 @@ const POSTS_ROOT = path.resolve(__dirname, '../src/content/posts');
 
 const LANG_NAMES = {
   zh: 'Simplified Chinese (中文)',
+  'zh-Hant': 'Traditional Chinese (繁體中文)',
   es: 'Spanish (Español)',
   fr: 'French (Français)',
   de: 'German (Deutsch)',

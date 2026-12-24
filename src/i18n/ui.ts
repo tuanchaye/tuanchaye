@@ -138,6 +138,52 @@ export const UI: Record<Locale, UIStrings> = {
     searchPage: { title: '搜索', placeholder: '搜索文章…', noResult: '没有找到相关结果。' },
   },
 
+  'zh-Hant': {
+    nav: { home: '首頁', articles: '文章', about: '關於', contact: '聯絡' },
+    search: { placeholder: '搜尋文章…', aria: '搜尋文章' },
+    hero: {
+      title: '中國茶知識，化繁為簡',
+      subtitle:
+        '團茶葉（TuanChaYe）是面向全球讀者的中國茶知識平台。認識茶的種類、沖泡方法、茶文化，以及如何挑選好茶。',
+    },
+    home: {
+      browseByCategory: '依分類瀏覽',
+      latest: '最新',
+      browseAll: '瀏覽全部',
+      newGuides: '我們會持續更新更多指南。',
+      viewAll: '查看全部文章',
+    },
+    category: { home: '首頁', articlesIn: '分類文章：' },
+    postsList: {
+      title: '文章',
+      description: '團茶葉上所有中國茶文章：茶的種類、沖泡指南與茶文化。',
+    },
+    article: {
+      shareLabel: '分享這篇文章',
+      copy: '複製連結',
+      copied: '已複製！',
+      like: '讚',
+      save: '收藏',
+      commentsTitle: '評論',
+      yourName: '你的暱稱',
+      commentPlaceholder: '說說你的想法（請勿留下聯絡方式）',
+      postComment: '發表評論',
+      posting: '發表中…',
+      beFirst: '來搶頭香，發表第一則評論。',
+      thanks: '謝謝！你的評論已發布。',
+      errName: '請填寫暱稱。',
+      errEmpty: '請輸入評論內容。',
+      errContact: '評論中請勿留下電話 / 電郵 / 社群帳號 / 連結。',
+      networkErr: '網路錯誤，請重試。',
+      commentsClosed: '本文已關閉評論。',
+      relatedPosts: '相關文章',
+    },
+    footer: '© {year} 團茶葉 TuanChaYe · 面向全球讀者的中國茶知識',
+    notAvailable: '本文尚無繁體中文版本，以下為英文原文。',
+    languageLabel: '語言',
+    searchPage: { title: '搜尋', placeholder: '搜尋文章…', noResult: '找不到相關結果。' },
+  },
+
   es: {
     nav: { home: 'Inicio', articles: 'Artículos', about: 'Acerca de', contact: 'Contacto' },
     search: { placeholder: 'Buscar artículos…', aria: 'Buscar artículos' },
