@@ -33,7 +33,7 @@ Plusieurs couches de mésophylle palissadique permettent à une feuille de survi
 
 L'anatomie de la feuille est une adaptation au climat. La chimie a suivi le mouvement.
 
-![](https://s.coze.cn/image/z1zTkuRGHmM/)
+![](/images/mirrored/7fe234a31ed5177b.jpg)
 
 ## Ce que cela fait à la tasse
 

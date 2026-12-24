@@ -33,7 +33,7 @@ cover: "/images/uploads/9c33cf5974784f45b542a9a59631fdc0~tplv-jv50ctfexx-compres
 
 Анатомия листа — это адаптация к климату. Химия последовала за ней.
 
-![](https://s.coze.cn/image/z1zTkuRGHmM/)
+![](/images/mirrored/7fe234a31ed5177b.jpg)
 
 ## Что это делает с чашкой
 

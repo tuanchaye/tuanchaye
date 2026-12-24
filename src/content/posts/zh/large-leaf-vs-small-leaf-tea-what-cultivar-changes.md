@@ -33,7 +33,7 @@ cover: "/images/uploads/9c33cf5974784f45b542a9a59631fdc0~tplv-jv50ctfexx-compres
 
 叶片解剖结构是对气候的适应。化学成分则是随之而来的副产品。
 
-![](https://s.coze.cn/image/z1zTkuRGHmM/)
+![](/images/mirrored/7fe234a31ed5177b.jpg)
 
 ## 这对茶汤意味着什么
 

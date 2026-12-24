@@ -37,7 +37,7 @@ Multiple palisade layers let a leaf survive cold and intense sun, which is why t
 
 Leaf anatomy is climate adaptation. The chemistry came along for the ride.
 
-![](https://s.coze.cn/image/z1zTkuRGHmM/)
+![](/images/mirrored/7fe234a31ed5177b.jpg)
 
 ## What that does to the cup
 

@@ -33,7 +33,7 @@ Varias capas de empalizada permiten que una hoja sobreviva al frío y al sol int
 
 La anatomía de la hoja es adaptación climática. La química vino de la mano.
 
-![](https://s.coze.cn/image/z1zTkuRGHmM/)
+![](/images/mirrored/7fe234a31ed5177b.jpg)
 
 ## Qué hace eso en la taza
 

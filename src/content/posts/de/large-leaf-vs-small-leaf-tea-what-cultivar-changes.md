@@ -33,7 +33,7 @@ Mehrere Palisadenschichten ermöglichen es einem Blatt, Kälte und intensive Son
 
 Die Blattanatomie ist eine Anpassung an das Klima. Die Chemie kam dabei mit.
 
-![](https://s.coze.cn/image/z1zTkuRGHmM/)
+![](/images/mirrored/7fe234a31ed5177b.jpg)
 
 ## Was das für die Tasse bedeutet
 

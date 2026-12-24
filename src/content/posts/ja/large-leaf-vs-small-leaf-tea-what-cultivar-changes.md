@@ -33,7 +33,7 @@ cover: "/images/uploads/9c33cf5974784f45b542a9a59631fdc0~tplv-jv50ctfexx-compres
 
 葉の解剖学的構造は気候への適応です。化学成分はその副産物としてついてきたのです。
 
-![](https://s.coze.cn/image/z1zTkuRGHmM/)
+![](/images/mirrored/7fe234a31ed5177b.jpg)
 
 ## それが茶碗に与える影響
 

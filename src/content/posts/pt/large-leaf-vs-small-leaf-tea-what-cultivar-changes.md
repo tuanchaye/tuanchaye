@@ -33,7 +33,7 @@ Múltiplas camadas paliçádicas permitem que a folha sobreviva ao frio e ao sol
 
 A anatomia da folha é adaptação climática. A química veio de carona.
 
-![](https://s.coze.cn/image/z1zTkuRGHmM/)
+![](/images/mirrored/7fe234a31ed5177b.jpg)
 
 ## O que isso faz na xícara
 
