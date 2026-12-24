@@ -34,7 +34,7 @@ cover: "/images/uploads/d0a20badb41b4c0984d2eda017c7bcc9~tplv-jv50ctfexx-compres
 
 那篇论文里有两个细节很少出现在选购指南中。同一种陶壶产生的**挥发性化合物水平是所有受测材质中最低的**——杯中的香气分子更少，而不是更多。作者认为多孔的器壁吸收了它们。而对整个品类更尴尬的是：**不锈钢在几乎所有指标上都与紫砂和朱泥在统计上无法区分**。
 
-![](https://s.coze.cn/image/9_31wGKB1eg/)
+![](/images/mirrored/7c384fcc138bb31a.jpg)
 
 ## 容量比材质更能决定一切
 

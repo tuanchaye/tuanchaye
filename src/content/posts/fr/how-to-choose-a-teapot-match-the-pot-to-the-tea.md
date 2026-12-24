@@ -34,7 +34,7 @@ Une seconde étude, publiée dans le *Journal of the Science of Food and Agricul
 
 Deux détails de cet article figurent rarement dans les guides d'achat. Les mêmes théières en argile ont produit les **niveaux les plus bas** de composés volatils de tous les matériaux testés — moins de molécules aromatiques dans la tasse, pas plus. Les auteurs suggèrent que la paroi poreuse les absorbe. Et plus embarrassant encore pour toute la catégorie : **l'acier inoxydable s'est comporté de manière statistiquement indiscernable du zisha et du zhuni** sur presque tous les critères.
 
-![](https://s.coze.cn/image/9_31wGKB1eg/)
+![](/images/mirrored/7c384fcc138bb31a.jpg)
 
 ## La taille décide plus que le matériau
 

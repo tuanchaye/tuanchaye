@@ -34,7 +34,7 @@ Eine zweite Studie im *Journal of the Science of Food and Agriculture* braute Oo
 
 Zwei Details in dieser Arbeit schaffen es selten in Kaufratgeber. Dieselben Tonkannen erzeugten die **niedrigsten** Gehalte an flüchtigen Verbindungen aller getesteten Materialien – weniger Aromamoleküle in der Tasse, nicht mehr. Die Autoren vermuten, dass die poröse Wandung sie absorbiert. Und noch unangenehmer für die ganze Kategorie: **Edelstahl schnitt bei fast allen Messwerten statistisch nicht unterscheidbar von Zisha und Zhuni ab**.
 
-![](https://s.coze.cn/image/9_31wGKB1eg/)
+![](/images/mirrored/7c384fcc138bb31a.jpg)
 
 ## Die Größe entscheidet mehr als das Material
 

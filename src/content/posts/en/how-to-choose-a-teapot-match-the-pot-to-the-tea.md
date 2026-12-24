@@ -37,7 +37,7 @@ A second study, in the *Journal of the Science of Food and Agriculture*, brewed
 
 Two details in that paper rarely make it into buying guides. The same clay pots produced the **lowest** volatile compound levels of any material tested — fewer aroma molecules in the cup, not more. The authors suggest the porous wall absorbs them. And more awkward for the whole category: **stainless steel performed statistically indistinguishably from zisha and zhuni** on almost every measure.
 
-![](https://s.coze.cn/image/9_31wGKB1eg/)
+![](/images/mirrored/7c384fcc138bb31a.jpg)
 
 ## Size Decides More Than Material
 

@@ -34,7 +34,7 @@ Um segundo estudo, no *Journal of the Science of Food and Agriculture*, preparou
 
 Dois detalhes nesse artigo raramente chegam aos guias de compra. Os mesmos bules de argila produziram os **menores** níveis de compostos voláteis de todos os materiais testados — menos moléculas de aroma na xícara, não mais. Os autores sugerem que a parede porosa as absorve. E, mais incômodo para toda a categoria: **o aço inoxidável teve desempenho estatisticamente indistinguível do zisha e do zhuni** em quase todas as medidas.
 
-![](https://s.coze.cn/image/9_31wGKB1eg/)
+![](/images/mirrored/7c384fcc138bb31a.jpg)
 
 ## O Tamanho Decide Mais que o Material
 

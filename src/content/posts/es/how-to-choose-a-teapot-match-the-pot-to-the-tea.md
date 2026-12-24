@@ -34,7 +34,7 @@ Un segundo estudio, en el *Journal of the Science of Food and Agriculture*, prep
 
 Dos detalles de ese artículo rara vez llegan a las guías de compra. Las mismas teteras de arcilla produjeron los niveles **más bajos** de compuestos volátiles de cualquier material probado: menos moléculas de aroma en la taza, no más. Los autores sugieren que la pared porosa las absorbe. Y algo más incómodo para toda la categoría: **el acero inoxidable se comportó estadísticamente indistinguible de la zisha y la zhuni** en casi todas las medidas.
 
-![](https://s.coze.cn/image/9_31wGKB1eg/)
+![](/images/mirrored/7c384fcc138bb31a.jpg)
 
 ## El tamaño decide más que el material
 
