@@ -37,7 +37,7 @@ Tabelle
 
 Zwei von sechs erreichten null Punkte. Die Schlussfolgerung der Übersichtsarbeit selbst lautet, dass weitere gut konzipierte Humanstudien erforderlich sind, um auf vorläufigen Befunden aufzubauen – eine höfliche Art zu sagen, dass der Fall noch nicht gemacht ist.
 
-![](https://s.coze.cn/image/kvdvGdt4URg/)
+![](/images/mirrored/c7ada53d6c42877b.jpg)
 
 ## Die größte Studie fand nichts
 

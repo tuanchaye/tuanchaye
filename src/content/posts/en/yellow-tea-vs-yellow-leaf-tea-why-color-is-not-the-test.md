@@ -44,7 +44,7 @@ After fixation, the hot leaves are wrapped in straw paper and go into a convecti
 
 Three fryings, three yellowings. Note the temperature. Green tea fixation runs well above 200 °C for seconds to minutes. Menhuang sits at 55 °C for two hours at a time. It is not cooking. It is a long, warm, damp rest.
 
-![](https://s.coze.cn/image/wSv6zKHpUzk/)
+![](/images/mirrored/b2417857ba7605e5.jpg)
 
 ## The four styles, and what each tastes like
 

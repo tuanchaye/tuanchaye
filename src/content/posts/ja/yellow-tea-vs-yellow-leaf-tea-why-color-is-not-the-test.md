@@ -40,7 +40,7 @@ cover: "/images/uploads/d0367d3fa525475f8236f5b9f6abe71a~tplv-jv50ctfexx-compres
 
 三度の炒り、三度の悶黄。温度に注目してください。緑茶の殺青は200 °Cをはるかに超える温度で数秒から数分です。悶黄は55 °Cで一度に2時間。調理ではありません。長く、温かく、湿った休息です。
 
-![](https://s.coze.cn/image/wSv6zKHpUzk/)
+![](/images/mirrored/b2417857ba7605e5.jpg)
 
 ## 四つのスタイルと、それぞれの味わい
 

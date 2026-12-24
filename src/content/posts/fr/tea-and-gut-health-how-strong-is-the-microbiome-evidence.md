@@ -37,7 +37,7 @@ Tableau
 
 Deux sur six ont obtenu zéro. La conclusion de la revue elle-même est que d'autres essais humains bien conçus sont nécessaires pour s'appuyer sur des résultats provisoires, ce qui est une façon polie de dire que le dossier n'est pas encore constitué.
 
-![](https://s.coze.cn/image/kvdvGdt4URg/)
+![](/images/mirrored/c7ada53d6c42877b.jpg)
 
 ## Le plus grand essai n'a rien trouvé
 

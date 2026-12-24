@@ -37,7 +37,7 @@ Bond 與 Derbyshire 於 2019 年發表在《Nutrients》的系統性回顧，是
 
 六項中有兩項得零分。該回顧本身的結論是，需要更多設計良好的人體試驗來建立在初步發現之上，這是一種委婉說法，意思是論點尚未成立。
 
-![](https://s.coze.cn/image/kvdvGdt4URg/)
+![](/images/mirrored/c7ada53d6c42877b.jpg)
 
 ## 規模最大的試驗什麼也沒發現
 

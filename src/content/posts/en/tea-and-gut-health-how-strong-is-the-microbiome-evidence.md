@@ -41,7 +41,7 @@ Bond and Derbyshire's 2019 systematic review in *Nutrients* is the cleanest in
 
 Two of six scored zero. The review's own conclusion is that further well-designed human trials are required to build on provisional findings, which is a polite way of saying the case is not yet made.
 
-![](https://s.coze.cn/image/kvdvGdt4URg/)
+![](/images/mirrored/c7ada53d6c42877b.jpg)
 
 ## The largest trial found nothing
 

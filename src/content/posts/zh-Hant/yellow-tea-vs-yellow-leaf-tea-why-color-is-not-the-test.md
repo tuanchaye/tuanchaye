@@ -40,7 +40,7 @@ cover: "/images/uploads/d0367d3fa525475f8236f5b9f6abe71a~tplv-jv50ctfexx-compres
 
 三炒三悶。注意溫度。綠茶殺青的溫度遠高於200 °C，持續數秒至數分鐘。悶黃則是在55 °C下每次兩小時。這不是烹煮，而是一段漫長、溫熱、潮濕的靜置。
 
-![](https://s.coze.cn/image/wSv6zKHpUzk/)
+![](/images/mirrored/b2417857ba7605e5.jpg)
 
 ## 四種風格，以及各自的滋味
 

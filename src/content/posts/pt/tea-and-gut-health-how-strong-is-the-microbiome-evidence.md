@@ -37,7 +37,7 @@ Tabela
 
 Dois de seis tiraram zero. A própria conclusão da revisão é que mais ensaios humanos bem desenhados são necessários para construir sobre achados provisórios, o que é uma forma educada de dizer que o caso ainda não está feito.
 
-![](https://s.coze.cn/image/kvdvGdt4URg/)
+![](/images/mirrored/c7ada53d6c42877b.jpg)
 
 ## O maior ensaio não encontrou nada
 

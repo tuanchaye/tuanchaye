@@ -37,7 +37,7 @@ Bond 和 Derbyshire 2019 年发表在 *Nutrients* 上的系统综述是目前最
 
 六项中有两项得分为零。该综述自己的结论是，需要进一步设计良好的人体试验来建立在初步发现之上——这是一种礼貌的说法，意思是证据尚未成立。
 
-![](https://s.coze.cn/image/kvdvGdt4URg/)
+![](/images/mirrored/c7ada53d6c42877b.jpg)
 
 ## 规模最大的试验没有发现任何效果
 

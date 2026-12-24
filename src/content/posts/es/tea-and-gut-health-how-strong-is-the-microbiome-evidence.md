@@ -37,7 +37,7 @@ Tabla
 
 Dos de seis obtuvieron cero. La conclusión de la propia revisión es que se requieren más ensayos humanos bien diseñados para ampliar hallazgos provisionales, lo cual es una forma cortés de decir que el caso aún no está demostrado.
 
-![](https://s.coze.cn/image/kvdvGdt4URg/)
+![](/images/mirrored/c7ada53d6c42877b.jpg)
 
 ## El ensayo más grande no encontró nada
 

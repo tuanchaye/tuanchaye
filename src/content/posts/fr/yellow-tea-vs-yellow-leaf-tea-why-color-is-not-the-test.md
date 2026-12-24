@@ -40,7 +40,7 @@ Après la fixation, les feuilles chaudes sont enveloppées dans du papier de pai
 
 Trois torréfactions, trois jaunissements. Notez la température. La fixation du thé vert se fait bien au-dessus de 200 °C pendant des secondes à des minutes. Le menhuang se tient à 55 °C pendant deux heures d'affilée. Ce n'est pas une cuisson. C'est un long repos chaud et humide.
 
-![](https://s.coze.cn/image/wSv6zKHpUzk/)
+![](/images/mirrored/b2417857ba7605e5.jpg)
 
 ## Les quatre styles, et le goût de chacun
 

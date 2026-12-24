@@ -40,7 +40,7 @@ Nach dem Fixieren werden die heißen Blätter in Strohpapier gewickelt und komme
 
 Drei Röstungen, drei Vergilbungen. Beachten Sie die Temperatur. Das Fixieren von grünem Tee läuft weit über 200 °C für Sekunden bis Minuten. Menhuang liegt bei 55 °C für jeweils zwei Stunden. Es ist kein Kochen. Es ist eine lange, warme, feuchte Ruhe.
 
-![](https://s.coze.cn/image/wSv6zKHpUzk/)
+![](/images/mirrored/b2417857ba7605e5.jpg)
 
 ## Die vier Stile und wie jeder schmeckt
 

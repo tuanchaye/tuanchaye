@@ -40,7 +40,7 @@ Após a fixação, as folhas quentes são embrulhadas em papel de palha e vão p
 
 Três torras, três amarelecimentos. Note a temperatura. A fixação do chá verde ocorre bem acima de 200 °C por segundos a minutos. O menhuang fica a 55 °C por duas horas de cada vez. Não é cozinhar. É um descanso longo, morno e úmido.
 
-![](https://s.coze.cn/image/wSv6zKHpUzk/)
+![](/images/mirrored/b2417857ba7605e5.jpg)
 
 ## Os quatro estilos, e o sabor de cada um
 

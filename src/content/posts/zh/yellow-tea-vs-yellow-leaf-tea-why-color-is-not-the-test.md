@@ -40,7 +40,7 @@ cover: "/images/uploads/d0367d3fa525475f8236f5b9f6abe71a~tplv-jv50ctfexx-compres
 
 三炒三闷。注意温度。绿茶杀青的温度远高于200 °C，持续数秒到数分钟。闷黄则是在55 °C下每次持续两小时。这不是在烹煮，而是一次漫长、温热、湿润的静置。
 
-![](https://s.coze.cn/image/wSv6zKHpUzk/)
+![](/images/mirrored/b2417857ba7605e5.jpg)
 
 ## 四种风格，以及各自的味道
 

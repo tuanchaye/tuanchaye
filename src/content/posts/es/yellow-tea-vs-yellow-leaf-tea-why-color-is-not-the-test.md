@@ -40,7 +40,7 @@ Tras la fijación, las hojas calientes se envuelven en papel de paja y entran en
 
 Tres frituras, tres amarilleados. Fíjate en la temperatura. La fijación del té verde se hace muy por encima de 200 °C durante segundos o minutos. El menhuang se queda a 55 °C durante dos horas seguidas. No es cocinar. Es un reposo largo, cálido y húmedo.
 
-![](https://s.coze.cn/image/wSv6zKHpUzk/)
+![](/images/mirrored/b2417857ba7605e5.jpg)
 
 ## Los cuatro estilos y a qué sabe cada uno
 
