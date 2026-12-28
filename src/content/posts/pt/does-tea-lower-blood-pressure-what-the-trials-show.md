@@ -61,7 +61,7 @@ A comparação que importa não é chá contra nada, mas chá contra a bebida ad
 * **Deixe o açúcar de fora.** Essa é a variável com o efeito maior.
 * **Conte ao seu médico.** O chá é um acréscimo a um plano, não um substituto para ele.
 
-![](https://s.coze.cn/image/FoGTE36n4z0/)
+![](/images/mirrored/683ba34c142ae7fe.jpg)
 
 ## Perguntas frequentes
 

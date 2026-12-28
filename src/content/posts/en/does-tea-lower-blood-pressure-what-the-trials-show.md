@@ -65,7 +65,7 @@ The comparison that matters is not tea against nothing, but tea against the swee
 * **Keep the sugar out.** That is the variable with the larger effect.
 * **Tell your doctor.** Tea is an addition to a plan, not a replacement for one.
 
-![](https://s.coze.cn/image/FoGTE36n4z0/)
+![](/images/mirrored/683ba34c142ae7fe.jpg)
 
 ## Frequently asked questions
 

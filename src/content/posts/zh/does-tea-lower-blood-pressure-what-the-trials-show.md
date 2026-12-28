@@ -61,7 +61,7 @@ cover: "/images/uploads/6d9c8a40996b438db5a84a366b25bdf2~tplv-jv50ctfexx-compres
 * **不加糖。** 那是效应更大的变量。
 * **告诉你的医生。** 茶是对计划的补充，而非替代。
 
-![](https://s.coze.cn/image/FoGTE36n4z0/)
+![](/images/mirrored/683ba34c142ae7fe.jpg)
 
 ## 常见问题
 

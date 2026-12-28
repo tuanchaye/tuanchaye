@@ -61,7 +61,7 @@ cover: "/images/uploads/6d9c8a40996b438db5a84a366b25bdf2~tplv-jv50ctfexx-compres
 * **砂糖は入れない。** より大きな影響を持つ変数はこれです。
 * **医師に伝える。** お茶は計画への追加であり、計画の代わりではありません。
 
-![](https://s.coze.cn/image/FoGTE36n4z0/)
+![](/images/mirrored/683ba34c142ae7fe.jpg)
 
 ## よくある質問
 

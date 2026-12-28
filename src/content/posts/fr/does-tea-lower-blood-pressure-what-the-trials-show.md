@@ -59,7 +59,7 @@ La comparaison qui compte n'est pas le thé contre rien, mais le thé contre la 
 * **Gardez le sucre dehors.** C'est la variable à l'effet le plus important.
 * **Parlez-en à votre médecin.** Le thé s'ajoute à un plan, il ne le remplace pas.
 
-![](https://s.coze.cn/image/FoGTE36n4z0/)
+![](/images/mirrored/683ba34c142ae7fe.jpg)
 
 ## Questions fréquentes
 

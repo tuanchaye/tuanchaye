@@ -61,7 +61,7 @@ Der Vergleich, auf den es ankommt, ist nicht Tee gegen nichts, sondern Tee gegen
 * **Den Zucker weglassen.** Das ist die Variable mit dem größeren Effekt.
 * **Sagen Sie es Ihrem Arzt.** Tee ist eine Ergänzung zu einem Plan, kein Ersatz dafür.
 
-![](https://s.coze.cn/image/FoGTE36n4z0/)
+![](/images/mirrored/683ba34c142ae7fe.jpg)
 
 ## Häufig gestellte Fragen
 

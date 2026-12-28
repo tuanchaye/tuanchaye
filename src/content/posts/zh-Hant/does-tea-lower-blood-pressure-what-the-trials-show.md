@@ -61,7 +61,7 @@ cover: "/images/uploads/6d9c8a40996b438db5a84a366b25bdf2~tplv-jv50ctfexx-compres
 * **不要加糖。** 那才是影響更大的變數。
 * **告訴你的醫生。** 茶是計畫的補充，而非替代。
 
-![](https://s.coze.cn/image/FoGTE36n4z0/)
+![](/images/mirrored/683ba34c142ae7fe.jpg)
 
 ## 常見問題
 

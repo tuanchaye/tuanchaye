@@ -61,7 +61,7 @@ La comparación que importa no es el té frente a nada, sino el té frente a la 
 * **Mantén fuera el azúcar.** Esa es la variable con el efecto mayor.
 * **Díselo a tu médico.** El té es un añadido a un plan, no un sustituto de él.
 
-![](https://s.coze.cn/image/FoGTE36n4z0/)
+![](/images/mirrored/683ba34c142ae7fe.jpg)
 
 ## Preguntas frecuentes
 
